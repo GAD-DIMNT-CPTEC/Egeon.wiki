@@ -109,4 +109,14 @@ singularity build --fakeroot ubuntu_remix_latest-vx.y.z.sif ubuntu_remix_latest/
 
 ## SLURM
 
-Cheat sheet de utilização do Slurm: https://slurm.schedmd.com/pdfs/summary.pdf
+Algumas equivalências entre o PBSPro (XC50) e o Slurm:
+
+| Instrução | PBSPro | Slurm |
+|-----------|--------|-------|
+| Listagem dos jobs | `qstat` | `squeue` |
+| Submissão de um job | `qsub <script>`  | `sbatch <script>` |
+| Eliminação de um job | `qdel <script>` | `scontrol delete <script>` |
+| Informações sobre os nós e partições | `apstat` | `sinfo` |
+
+
+Cheat sheet de utilização do Slurm: https://slurm.schedmd.com/pdfs/summary.pdf.
