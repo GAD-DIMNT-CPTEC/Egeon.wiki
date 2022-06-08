@@ -108,3 +108,5 @@ singularity build --fakeroot ubuntu_remix_latest-vx.y.z.sif ubuntu_remix_latest/
 ```
 
 ## SLURM
+
+Cheat sheet de utilização do Slurm: https://slurm.schedmd.com/pdfs/summary.pdf
