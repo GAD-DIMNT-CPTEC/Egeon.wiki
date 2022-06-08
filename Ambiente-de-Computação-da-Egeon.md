@@ -115,7 +115,7 @@ Algumas equivalências entre o PBSPro (XC50) e o Slurm:
 |-----------|--------|-------|
 | Listagem dos jobs | `qstat` | `squeue` |
 | Submissão de um job | `qsub <script>`  | `sbatch <script>` |
-| Eliminação de um job | `qdel <script>` | `scontrol delete <script>` |
+| Eliminação de um job | `qdel <jobid>` | `scancel <jobid>` |
 | Informações sobre os nós e partições | `apstat` | `sinfo` |
 
 
