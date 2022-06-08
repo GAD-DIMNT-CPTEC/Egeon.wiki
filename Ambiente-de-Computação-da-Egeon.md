@@ -2,7 +2,7 @@
 
 ## Ambientes de compilação da Egeon
 
-A máquina Egeon possui ambientes de compilação GNU e Intel. Seguindo orientações do Grupo de Computação Científica (GCC), os ambientes para o uso destes compiladores são os seguintes:
+A máquina Egeon possui ambientes de compilação GNU e Intel. Seguindo orientações do Grupo de Computação Científica (GCC, agradecimentos ao Deniz Eiras e ao Luiz Flávio), os ambientes para o uso destes compiladores são os seguintes:
 
 ### GNU
 
