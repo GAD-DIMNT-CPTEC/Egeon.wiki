@@ -1,10 +1,8 @@
-# Ambiente de Computação da Egeon
-
-## Ambientes de compilação da Egeon
+# Ambientes de compilação
 
 A máquina Egeon possui ambientes de compilação GNU e Intel. Seguindo orientações do Grupo de Computação Científica (GCC, agradecimentos ao Deniz Eiras e ao Luiz Flávio), os ambientes para o uso destes compiladores são os seguintes:
 
-### GNU
+## GNU
 
 ```
 Currently Loaded Modules:
@@ -12,7 +10,7 @@ Currently Loaded Modules:
   2) ucx/1.11.2   4) netcdf/4.7.4     6) phdf5/1.10.8           8) libfabric/1.13.0
 ```
 
-### Intel
+## Intel
 
 ```
 Currently Loaded Modules:
@@ -22,7 +20,7 @@ Currently Loaded Modules:
   4) compiler/2022.0.2      8) impi/2021.5.1   12) netcdf-fortran/4.5.3
 ```
 
-### Aliases para os ambientes
+## Aliases para os ambientes
 
 Para facilitar a configuração destes ambientes, sugere-se a criação das aliases abaixo. Estes comando podem ser adicionados no arquivo `$USER/.aliases`:
 
@@ -57,7 +55,7 @@ alias mintel='module purge; \
               module load hwloc'
 ```
 
-## Singularity
+# Singularity
 
 A máquina Egeon possui o Singularity instalado por padrão. Para utilizar containers para a compilação de programas utilizando, e.g., versões mais antigas do compilador GNU, pode-se utilizar o arquivo `ubuntu_remix_latest-gcc_4.8.5.sif`:
 
@@ -107,7 +105,7 @@ Para escrever uma nova imagem a partir do sandbox:
 singularity build --fakeroot ubuntu_remix_latest-vx.y.z.sif ubuntu_remix_latest/
 ```
 
-## SLURM
+# SLURM
 
 Algumas equivalências entre o PBSPro (XC50) e o Slurm:
 
@@ -118,5 +116,12 @@ Algumas equivalências entre o PBSPro (XC50) e o Slurm:
 | Eliminação de um job | `qdel <jobid>` | `scancel <jobid>` |
 | Informações sobre os nós e partições | `apstat` | `sinfo` |
 
-
 Cheat sheet de utilização do Slurm: https://slurm.schedmd.com/pdfs/summary.pdf.
+
+# Diretórios
+
+* `/pesq/dados/dmddados`: diretório de dados de uso comum da DIMNT (condições iniciais, de contorno etc);
+* `/pesq/dados/ensemble`: diretório NetApp do ensemble;
+* `/pesq/dados/das`: diretório NetApp da assimilação de dados;
+* `/pesq/scripts/transicao`: diretório NetApp da transição dos modelos (DIMNT->DIPTC);
+* `/pesq/share/das/dist/`: diretório para disponibilização de dados via FTP (acessar pelo navegador a partir do endereço http://ftp1.cptec.inpe.br/pesquisa/das/)
